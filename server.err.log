@@ -1,0 +1,35 @@
+Error: Remove this student enrollment first
+    at conflict (D:\DatabaseIntegrationSystem\src\config\localStore.js:61:15)
+    at Object.deleteStudent (D:\DatabaseIntegrationSystem\src\config\localStore.js:130:11)
+    at Object.deleteStudent (D:\DatabaseIntegrationSystem\src\models\Student.js:78:49)
+    at Object.deleteStudent (D:\DatabaseIntegrationSystem\src\services\studentService.js:38:23)
+    at deleteStudent (D:\DatabaseIntegrationSystem\src\controllers\studentController.js:61:37)
+    at Layer.handle [as handle_request] (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\route.js:149:13)
+    at D:\DatabaseIntegrationSystem\src\middlewares\validationMiddleware.js:25:12
+    at Layer.handle [as handle_request] (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\route.js:149:13) {
+  statusCode: 409,
+  code: 'STUDENT_HAS_ENROLLMENTS'
+}
+Error: Remove this course enrollment first
+    at conflict (D:\DatabaseIntegrationSystem\src\config\localStore.js:61:15)
+    at Object.deleteCourse (D:\DatabaseIntegrationSystem\src\config\localStore.js:179:11)
+    at Object.deleteCourse (D:\DatabaseIntegrationSystem\src\models\Course.js:45:49)
+    at Object.deleteCourse (D:\DatabaseIntegrationSystem\src\services\courseService.js:22:22)
+    at deleteCourse (D:\DatabaseIntegrationSystem\src\controllers\courseController.js:49:36)
+    at Layer.handle [as handle_request] (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\route.js:149:13)
+    at D:\DatabaseIntegrationSystem\src\middlewares\validationMiddleware.js:25:12
+    at Layer.handle [as handle_request] (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\DatabaseIntegrationSystem\node_modules\express\lib\router\route.js:149:13) {
+  statusCode: 409,
+  code: 'COURSE_HAS_ENROLLMENTS'
+}
+Error: Student already enrolled for this course
+    at Object.createEnrollment (D:\DatabaseIntegrationSystem\src\services\enrollmentService.js:26:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createEnrollment (D:\DatabaseIntegrationSystem\src\controllers\enrollmentController.js:13:24) {
+  statusCode: 409,
+  code: 'DUPLICATE_ENROLLMENT'
+}
